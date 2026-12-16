@@ -1,0 +1,6 @@
+{
+  "name": "React + Vite Beginner Studio",
+  "description": "An interactive, step-by-step React and Vite learning web application featuring live typing terminal simulations, real-time code previews, and full chapter navigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
